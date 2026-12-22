@@ -8,10 +8,8 @@
 
 <br/>
 
-<a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://x.com/ywwshaschwarz"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://github.com/maidenlikes"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
-<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
 
 <br/><br/>
 
@@ -26,18 +24,18 @@
 ```typescript
 const Yuwwsha = {
   github: "@maidenlikes",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
+  role: "Backend Developer",
+  aka: "Yuwwsha",
+  currently: "Building scalable APIs, automated workflows, and reliable systems",
   interests: [
-    "Consumer Technology",
-    "AI & Creative Technology",
-    "3D Wearable Fashion",
-    "Onchain Products",
-    "Neurotechnology"
+    "Backend Architecture",
+    "Database & Concurrency",
+    "API & Webhook Automation",
+    "Linux & Self-Hosting",
+    "Anime & Light Novels"
   ],
-  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
-  philosophy: "Make useful things, then make them fun and fundable."
+  languages: ["Go", "Python", "TypeScript", "JavaScript", "SQL"],
+  philosophy: "Keep it simple, keep it atomic, keep it running."
 };
 ```
 
